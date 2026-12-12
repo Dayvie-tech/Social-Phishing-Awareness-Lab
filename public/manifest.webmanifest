@@ -1,1 +1,17 @@
-{"name":"Social Phishing Awareness Lab","short_name":"SPAL","start_url":"/","display":"standalone","background_color":"#081426","theme_color":"#081426","icons":[{"src":"/icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "Social Phishing Awareness Lab",
+  "short_name": "SPAL",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#081426",
+  "theme_color": "#081426",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
