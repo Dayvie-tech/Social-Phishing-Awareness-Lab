@@ -10,7 +10,7 @@ A defensive personal cybersecurity learning lab for Facebook, Instagram and X.
 - Use with consenting participants only.
 
 ## Stack
-React, TypeScript, Vite, Supabase (optional until a dedicated project is connected), and an installable PWA for Android.
+React, TypeScript, Vite, Supabase (dedicated SPAL project), and an installable PWA for Android.
 
 ## Local setup
 ```bash
@@ -18,10 +18,10 @@ npm install
 cp .env.example .env.local
 npm run dev
 ```
-The frontend runs in local demo mode without Supabase settings. Set VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to connect a dedicated SPAL project. Never expose a service-role key in the browser.
+The frontend is configured for the dedicated SPAL Supabase project. Its browser key is a publishable key; never expose a service-role key. Never expose a service-role key in the browser.
 
 ## Android
 Deploy over HTTPS, open the site in Chrome on Android, then select Install app / Add to Home screen.
 
 ## Database
-Apply `supabase/migrations/001_initial_schema.sql` to the dedicated SPAL Supabase project after it is created. All exposed tables have RLS enabled.
+The initial schema and activity indexes are applied to the dedicated SPAL Supabase project. All exposed tables have RLS enabled.
